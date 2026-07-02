@@ -19,16 +19,16 @@ module PaysecureApiDocumentationLive
       @ap_is ||= ApIsApi.new @global_configuration
     end
 
-    # Access to pay_in_api controller.
-    # @return [PayInApi] Returns the controller instance.
-    def pay_in_api
-      @pay_in_api ||= PayInApi.new @global_configuration
+    # Access to payin_ap_is controller.
+    # @return [PayinApIsApi] Returns the controller instance.
+    def payin_ap_is
+      @payin_ap_is ||= PayinApIsApi.new @global_configuration
     end
 
-    # Access to pay_out_api controller.
-    # @return [PayOutApi] Returns the controller instance.
-    def pay_out_api
-      @pay_out_api ||= PayOutApi.new @global_configuration
+    # Access to payout_ap_is controller.
+    # @return [PayoutApIsApi] Returns the controller instance.
+    def payout_ap_is
+      @payout_ap_is ||= PayoutApIsApi.new @global_configuration
     end
 
     # Access to get_balance_api controller.

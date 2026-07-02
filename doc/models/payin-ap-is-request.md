@@ -1,11 +1,11 @@
 
-# Payin Api Request
+# Payin Ap Is Request
 
 *This model accepts additional fields of type Object.*
 
 ## Structure
 
-`PayinApiRequest`
+`PayinApIsRequest`
 
 ## Fields
 
@@ -25,7 +25,7 @@
 ## Example
 
 ```ruby
-payin_api_request = PayinApiRequest.new(
+payin_ap_is_request = PayinApIsRequest.new(
   client: Client8.new(
     email: 'ashishm.21190@gmail.com',
     street_address: 'test test',

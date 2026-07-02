@@ -1,30 +1,30 @@
-# Pay Out API
+# Payout AP Is
 
 ```ruby
-pay_out_api = client.pay_out_api
+payout_ap_is_api = client.payout_ap_is
 ```
 
 ## Class Name
 
-`PayOutApi`
+`PayoutApIsApi`
 
 ## Methods
 
-* [Create Pay Out](../../doc/controllers/pay-out-api.md#create-pay-out)
-* [Get Status](../../doc/controllers/pay-out-api.md#get-status)
-* [Create Pay Out 1](../../doc/controllers/pay-out-api.md#create-pay-out-1)
-* [Get Status 1](../../doc/controllers/pay-out-api.md#get-status-1)
-* [Create Payout 2](../../doc/controllers/pay-out-api.md#create-payout-2)
-* [Create Pay Out 3](../../doc/controllers/pay-out-api.md#create-pay-out-3)
-* [Get Status 2](../../doc/controllers/pay-out-api.md#get-status-2)
-* [Create Pay Out 11](../../doc/controllers/pay-out-api.md#create-pay-out-11)
-* [Get Status 3](../../doc/controllers/pay-out-api.md#get-status-3)
-* [Payout API](../../doc/controllers/pay-out-api.md#payout-api)
-* [Payout](../../doc/controllers/pay-out-api.md#payout)
-* [Payout API 1](../../doc/controllers/pay-out-api.md#payout-api-1)
-* [New Request](../../doc/controllers/pay-out-api.md#new-request)
-* [Create Pay Out 21](../../doc/controllers/pay-out-api.md#create-pay-out-21)
-* [Get Status 4](../../doc/controllers/pay-out-api.md#get-status-4)
+* [Create Pay Out](../../doc/controllers/payout-ap-is.md#create-pay-out)
+* [Get Status](../../doc/controllers/payout-ap-is.md#get-status)
+* [Create Pay Out 1](../../doc/controllers/payout-ap-is.md#create-pay-out-1)
+* [Get Status 1](../../doc/controllers/payout-ap-is.md#get-status-1)
+* [Create Payout 2](../../doc/controllers/payout-ap-is.md#create-payout-2)
+* [Create Pay Out 3](../../doc/controllers/payout-ap-is.md#create-pay-out-3)
+* [Get Status 2](../../doc/controllers/payout-ap-is.md#get-status-2)
+* [Create Pay Out 11](../../doc/controllers/payout-ap-is.md#create-pay-out-11)
+* [Get Status 3](../../doc/controllers/payout-ap-is.md#get-status-3)
+* [Payout AP Is](../../doc/controllers/payout-ap-is.md#payout-ap-is)
+* [Payout](../../doc/controllers/payout-ap-is.md#payout)
+* [Payout API S1](../../doc/controllers/payout-ap-is.md#payout-api-s1)
+* [New Request](../../doc/controllers/payout-ap-is.md#new-request)
+* [Create Pay Out 21](../../doc/controllers/payout-ap-is.md#create-pay-out-21)
+* [Get Status 4](../../doc/controllers/payout-ap-is.md#get-status-4)
 
 
 # Create Pay Out
@@ -100,7 +100,7 @@ body = CreatePayOutRequest.new(
   pending_redirect: 'https://pending.com'
 )
 
-result = pay_out_api.create_pay_out(
+result = payout_ap_is_api.create_pay_out(
   brand_id,
   body
 )
@@ -323,7 +323,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 payout_id = 'payoutId4'
 
-result = pay_out_api.get_status(payout_id)
+result = payout_ap_is_api.get_status(payout_id)
 
 if result.success?
   puts result.data
@@ -455,7 +455,7 @@ body = CreatePayOutRequest1.new(
   failure_callback: 'https://webhook.site/d7660184-d724-480c-bad0-cf0480f5518e'
 )
 
-result = pay_out_api.create_pay_out1(
+result = payout_ap_is_api.create_pay_out1(
   brand_id,
   body
 )
@@ -559,7 +559,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 payout_id = 'payoutId4'
 
-result = pay_out_api.get_status1(payout_id)
+result = payout_ap_is_api.get_status1(payout_id)
 
 if result.success?
   puts result.data
@@ -689,7 +689,7 @@ body = CreatePayOutRequest1.new(
   failure_callback: 'https://failure.com'
 )
 
-result = pay_out_api.create_payout2(
+result = payout_ap_is_api.create_payout2(
   brand_id,
   body
 )
@@ -831,7 +831,7 @@ body = CreatePayOutRequest3.new(
   failure_callback: 'https://test2.com'
 )
 
-result = pay_out_api.create_pay_out3(body)
+result = payout_ap_is_api.create_pay_out3(body)
 
 if result.success?
   puts result.data
@@ -936,7 +936,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 payout_id = 'payoutId4'
 
-result = pay_out_api.get_status2(payout_id)
+result = payout_ap_is_api.get_status2(payout_id)
 
 if result.success?
   puts result.data
@@ -1057,7 +1057,7 @@ body = CreatePayOutRequest4.new(
   failure_callback: 'https://failure.com'
 )
 
-result = pay_out_api.create_pay_out11(body)
+result = payout_ap_is_api.create_pay_out11(body)
 
 if result.success?
   puts result.data
@@ -1157,7 +1157,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 payout_id = 'payoutId4'
 
-result = pay_out_api.get_status3(payout_id)
+result = payout_ap_is_api.get_status3(payout_id)
 
 if result.success?
   puts result.data
@@ -1222,9 +1222,9 @@ end
 ```
 
 
-# Payout API
+# Payout AP Is
 
-**Payout API Integration (SPEI)**
+**Payout APIs Integration (SPEI)**
 
 ---
 
@@ -1396,14 +1396,14 @@ jsonCopy{
 :information_source: **Note** This endpoint does not require authentication.
 
 ```ruby
-def payout_api(body)
+def payout_ap_is(body)
 ```
 
 ## Parameters
 
 | Parameter | Type | Tags | Description |
 |  --- | --- | --- | --- |
-| `body` | [`PayoutApiRequest`](../../doc/models/payout-api-request.md) | Body, Required | - |
+| `body` | [`PayoutApIsRequest`](../../doc/models/payout-ap-is-request.md) | Body, Required | - |
 
 ## Server
 
@@ -1418,7 +1418,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ## Example Usage
 
 ```ruby
-body = PayoutApiRequest.new(
+body = PayoutApIsRequest.new(
   client: Client45.new(
     email: 'ashishm.21190@gmail.com',
     country: 'MX',
@@ -1439,7 +1439,7 @@ body = PayoutApiRequest.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_out_api.payout_api(body)
+result = payout_ap_is_api.payout_ap_is(body)
 
 if result.success?
   puts result.data
@@ -1571,7 +1571,7 @@ body = PayoutRequest2.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_out_api.payout(body)
+result = payout_ap_is_api.payout(body)
 
 if result.success?
   puts result.data
@@ -1587,7 +1587,7 @@ end
 ```
 
 
-# Payout API 1
+# Payout API S1
 
 ### Create Payout
 
@@ -1626,14 +1626,14 @@ The response will contain the details of the initiated payout transaction.
 :information_source: **Note** This endpoint does not require authentication.
 
 ```ruby
-def payout_api1(body)
+def payout_ap_is1(body)
 ```
 
 ## Parameters
 
 | Parameter | Type | Tags | Description |
 |  --- | --- | --- | --- |
-| `body` | [`PayoutApiRequest1`](../../doc/models/payout-api-request-1.md) | Body, Required | - |
+| `body` | [`PayoutApIsRequest1`](../../doc/models/payout-ap-is-request-1.md) | Body, Required | - |
 
 ## Server
 
@@ -1648,7 +1648,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ## Example Usage
 
 ```ruby
-body = PayoutApiRequest1.new(
+body = PayoutApIsRequest1.new(
   client: Client67.new(
     email: 'akshayadeepsinghal@gmail.com',
     country: 'AU',
@@ -1664,7 +1664,7 @@ body = PayoutApiRequest1.new(
   failure_callback: 'https://failure.com'
 )
 
-result = pay_out_api.payout_api1(body)
+result = payout_ap_is_api.payout_ap_is1(body)
 
 if result.success?
   puts result.data
@@ -1813,7 +1813,7 @@ body = NewRequestRequest.new(
   failure_callback: '<https://failure.com>'
 )
 
-result = pay_out_api.new_request(body)
+result = payout_ap_is_api.new_request(body)
 
 if result.success?
   puts result.data
@@ -1959,7 +1959,7 @@ body = CreatePayOutRequest6.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_out_api.create_pay_out21(body)
+result = payout_ap_is_api.create_pay_out21(body)
 
 if result.success?
   puts result.data
@@ -2074,7 +2074,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 payout_id = 'payoutId4'
 
-result = pay_out_api.get_status4(payout_id)
+result = payout_ap_is_api.get_status4(payout_id)
 
 if result.success?
   puts result.data

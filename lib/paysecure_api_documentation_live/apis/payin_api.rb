@@ -6,7 +6,7 @@
 module PaysecureApiDocumentationLive
   # PayinApi
   class PayinApi < BaseApi
-    # ### **Payin API**
+    # ### **Payin APIs**
     # <img
     # src="https://content.pstmn.io/e448df41-3cb5-4b2a-9dc5-f961d9048bff/dW5uYW1
     # lZC0yLnBuZw==" alt="" height="301" width="800">

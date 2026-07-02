@@ -67,16 +67,16 @@ Use these headers on every API call unless noted.
 Install the gem from the command line:
 
 ```bash
-gem install ps-apimatic-sdk -v 0.0.1
+gem install ps-apimatic-sdk -v 0.0.2
 ```
 
 Or add the gem to your Gemfile and run `bundle`:
 
 ```ruby
-gem 'ps-apimatic-sdk', '0.0.1'
+gem 'ps-apimatic-sdk', '0.0.2'
 ```
 
-For additional gem details, see the [RubyGems page for the ps-apimatic-sdk gem](https://rubygems.org/gems/ps-apimatic-sdk/versions/0.0.1).
+For additional gem details, see the [RubyGems page for the ps-apimatic-sdk gem](https://rubygems.org/gems/ps-apimatic-sdk/versions/0.0.2).
 
 ## IRB Console Usage
 
@@ -115,13 +115,13 @@ ruby bin/console
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
 | Parameter | Type | Description |
 |  --- | --- | --- |
-| environment | [`Environment`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/README.md#environments) | The API environment. <br> **Default: `Environment.PRODUCTION`** |
+| environment | [`Environment`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/README.md#environments) | The API environment. <br> **Default: `Environment.PRODUCTION`** |
 | connection | `Faraday::Connection` | The Faraday connection object passed by the SDK user for making requests |
 | adapter | `Faraday::Adapter` | The Faraday adapter object passed by the SDK user for performing http requests |
 | timeout | `Float` | The value to use for connection timeout. <br> **Default: 30** |
@@ -131,9 +131,9 @@ The following parameters are configurable for the API Client:
 | retry_statuses | `Array` | A list of HTTP statuses to retry. <br> **Default: [408, 413, 429, 500, 502, 503, 504, 521, 522, 524]** |
 | retry_methods | `Array` | A list of HTTP methods to retry. <br> **Default: %i[get put]** |
 | http_callback | `HttpCallBack` | The Http CallBack allows defining callables for pre and post API calls. |
-| proxy_settings | [`ProxySettings`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/proxy-settings.md) | Optional proxy configuration to route HTTP requests through a proxy server. |
-| logging_configuration | [`LoggingConfiguration`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/logging-configuration.md) | The SDK logging configuration for API calls |
-| bearer_auth_credentials | [`BearerAuthCredentials`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/auth/oauth-2-bearer-token.md) | The credential object for OAuth 2 Bearer token |
+| proxy_settings | [`ProxySettings`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/proxy-settings.md) | Optional proxy configuration to route HTTP requests through a proxy server. |
+| logging_configuration | [`LoggingConfiguration`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/logging-configuration.md) | The SDK logging configuration for API calls |
+| bearer_auth_credentials | [`BearerAuthCredentials`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/auth/oauth-2-bearer-token.md) | The credential object for OAuth 2 Bearer token |
 
 The API client can be initialized as follows:
 
@@ -170,7 +170,7 @@ include PaysecureApiDocumentationLive
 client = Client.from_env
 ```
 
-See the [`Environment-Based Client Initialization`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/environment-based-client-initialization.md) section for details.
+See the [`Environment-Based Client Initialization`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/environment-based-client-initialization.md) section for details.
 
 ## Environments
 
@@ -186,46 +186,46 @@ The SDK can be configured to use a different environment for making API calls. A
 
 This API uses the following authentication schemes.
 
-* [`bearer (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/auth/oauth-2-bearer-token.md)
+* [`bearer (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/auth/oauth-2-bearer-token.md)
 
 ## List of APIs
 
-* [Pay in API](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/pay-in-api.md)
-* [Pay Out API](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/pay-out-api.md)
-* [Get Balance API](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/get-balance-api.md)
-* [Refund API](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/refund-api.md)
-* [🌎 Paypal Wallet](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/paypal-wallet.md)
-* [💳 Virtual Cards Payout](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/virtual-cards-payout.md)
-* [Trust Score](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/trust-score.md)
-* [Cashier AP Is](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/cashier-ap-is.md)
-* [Transaction Reporting](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/transaction-reporting.md)
-* [Get Balance API V2-Orchestration](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/get-balance-api-v2-orchestration.md)
-* [Global Collection](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/global-collection.md)
-* [Payout Manual Review](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/payout-manual-review.md)
-* [AP Is](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/ap-is.md)
-* [Payout](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/payout.md)
-* [Payin](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/payin.md)
-* [API](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/controllers/api.md)
+* [Payin AP Is](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/payin-ap-is.md)
+* [Payout AP Is](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/payout-ap-is.md)
+* [Get Balance API](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/get-balance-api.md)
+* [Refund API](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/refund-api.md)
+* [🌎 Paypal Wallet](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/paypal-wallet.md)
+* [💳 Virtual Cards Payout](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/virtual-cards-payout.md)
+* [Trust Score](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/trust-score.md)
+* [Cashier AP Is](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/cashier-ap-is.md)
+* [Transaction Reporting](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/transaction-reporting.md)
+* [Get Balance API V2-Orchestration](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/get-balance-api-v2-orchestration.md)
+* [Global Collection](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/global-collection.md)
+* [Payout Manual Review](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/payout-manual-review.md)
+* [AP Is](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/ap-is.md)
+* [Payout](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/payout.md)
+* [Payin](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/payin.md)
+* [API](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/controllers/api.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [ProxySettings](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/proxy-settings.md)
-* [Environment-Based Client Initialization](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/environment-based-client-initialization.md)
-* [AbstractLogger](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/abstract-logger.md)
-* [LoggingConfiguration](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/logging-configuration.md)
-* [RequestLoggingConfiguration](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/request-logging-configuration.md)
-* [ResponseLoggingConfiguration](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/response-logging-configuration.md)
+* [ProxySettings](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/proxy-settings.md)
+* [Environment-Based Client Initialization](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/environment-based-client-initialization.md)
+* [AbstractLogger](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/abstract-logger.md)
+* [LoggingConfiguration](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/logging-configuration.md)
+* [RequestLoggingConfiguration](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/request-logging-configuration.md)
+* [ResponseLoggingConfiguration](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/response-logging-configuration.md)
 
 ### HTTP
 
-* [HttpResponse](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/http-response.md)
-* [HttpRequest](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/http-request.md)
+* [HttpResponse](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/http-response.md)
+* [HttpRequest](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/http-request.md)
 
 ### Utilities
 
-* [ApiResponse](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/api-response.md)
-* [ApiHelper](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/api-helper.md)
-* [DateTimeHelper](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.1/doc/date-time-helper.md)
+* [ApiResponse](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/api-response.md)
+* [ApiHelper](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/api-helper.md)
+* [DateTimeHelper](https://www.github.com/sdks-io/ps-apimatic-ruby-sdk/tree/0.0.2/doc/date-time-helper.md)
 

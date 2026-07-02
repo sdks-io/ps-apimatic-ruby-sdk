@@ -4,8 +4,8 @@
 # by APIMATIC v3.0 ( https://www.apimatic.io ).
 
 module PaysecureApiDocumentationLive
-  # PayOutApi
-  class PayOutApi < BaseApi
+  # PayoutApIsApi
+  class PayoutApIsApi < BaseApi
     # To Initiate a payment, the very first call to make is /payout/
     # with the required data in the request body.
     # To generate a Payout, you are required to provide the `API key` (in the
@@ -365,7 +365,7 @@ module PaysecureApiDocumentationLive
         .execute
     end
 
-    # **Payout API Integration (SPEI)**
+    # **Payout APIs Integration (SPEI)**
     # ---
     # #### 1\. Request Payload Structure
     # Submit a JSON payload containing:
@@ -542,10 +542,10 @@ module PaysecureApiDocumentationLive
     # 
     #     - On `payout.error`: Log failure details, alert operations for manual
     # review, and optionally retry after fixing the root cause.
-    # @param [PayoutApiRequest] body Required parameter: TODO: type description
+    # @param [PayoutApIsRequest] body Required parameter: TODO: type description
     # here
     # @return [ApiResponse] Complete http response with raw body and status code.
-    def payout_api(body)
+    def payout_ap_is(body)
       @api_call
         .request(new_request_builder(HttpMethodEnum::POST,
                                      '/api/v1/payout',
@@ -642,10 +642,10 @@ module PaysecureApiDocumentationLive
     # 
     # #### Response Body
     # The response will contain the details of the initiated payout transaction.
-    # @param [PayoutApiRequest1] body Required parameter: TODO: type description
-    # here
+    # @param [PayoutApIsRequest1] body Required parameter: TODO: type
+    # description here
     # @return [ApiResponse] Complete http response with raw body and status code.
-    def payout_api1(body)
+    def payout_ap_is1(body)
       @api_call
         .request(new_request_builder(HttpMethodEnum::POST,
                                      '/api/v1/payout',

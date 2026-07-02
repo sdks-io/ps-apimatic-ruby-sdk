@@ -4,8 +4,8 @@
 # by APIMATIC v3.0 ( https://www.apimatic.io ).
 
 module PaysecureApiDocumentationLive
-  # PayInApi
-  class PayInApi < BaseApi
+  # PayinApIsApi
+  class PayinApIsApi < BaseApi
     # To Initiate a payment, the very first call to make is `/purchases` with
     # the required data in the request body.
     # To generate a Purchase, you are required to provide the `Brand ID` (in the
@@ -1008,10 +1008,10 @@ module PaysecureApiDocumentationLive
     # payment.
     # 
     #     - On `payment.expired`: cancel order.
-    # @param [PayinApiRequest] body Required parameter: TODO: type description
+    # @param [PayinApIsRequest] body Required parameter: TODO: type description
     # here
     # @return [ApiResponse] Complete http response with raw body and status code.
-    def payin_api(body)
+    def payin_ap_is(body)
       @api_call
         .request(new_request_builder(HttpMethodEnum::POST,
                                      '/api/v1/purchases',
@@ -1333,7 +1333,7 @@ module PaysecureApiDocumentationLive
     # client information including email, address, and phone, the purchase
     # details such as currency and products, the payment method, and various
     # callback and redirect URLs.
-    # **Final Steps for Payin API Integration**
+    # **Final Steps for Payin APIs Integration**
     # 1. **Set Up Authentication & Headers**
     # 
     #     - **Endpoint:** POST >
@@ -1380,7 +1380,7 @@ module PaysecureApiDocumentationLive
     # 
     #             - failure_redirect (HTTPS URL after failure)
     # 
-    # 3. **Invoke the Payin API**
+    # 3. **Invoke the Payin APIs**
     # 
     #     - Send the JSON payload to
     # [https://api.paysecure.net/v1/purchases](https://api.paysecure.net/v1/purc

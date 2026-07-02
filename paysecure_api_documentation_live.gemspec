@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name = 'ps-apimatic-sdk'
-  s.version = '0.0.1'
+  s.version = '0.0.2'
   s.summary = 'Sample SDK'
   s.description = 'Sample SDKs for PS by APIMatic'
   s.authors = ['Muhammad Rafay']

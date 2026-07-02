@@ -1,35 +1,35 @@
-# Pay in API
+# Payin AP Is
 
 ```ruby
-pay_in_api = client.pay_in_api
+payin_ap_is_api = client.payin_ap_is
 ```
 
 ## Class Name
 
-`PayInApi`
+`PayinApIsApi`
 
 ## Methods
 
-* [Purchases](../../doc/controllers/pay-in-api.md#purchases)
-* [Get Status](../../doc/controllers/pay-in-api.md#get-status)
-* [Create Purchase](../../doc/controllers/pay-in-api.md#create-purchase)
-* [Get Status 1](../../doc/controllers/pay-in-api.md#get-status-1)
-* [Purchases 1](../../doc/controllers/pay-in-api.md#purchases-1)
-* [Purchases 2](../../doc/controllers/pay-in-api.md#purchases-2)
-* [Get Status 2](../../doc/controllers/pay-in-api.md#get-status-2)
-* [Purchases 3](../../doc/controllers/pay-in-api.md#purchases-3)
-* [Get Status 3](../../doc/controllers/pay-in-api.md#get-status-3)
-* [Purchases 4](../../doc/controllers/pay-in-api.md#purchases-4)
-* [Get Status 4](../../doc/controllers/pay-in-api.md#get-status-4)
-* [Payin API](../../doc/controllers/pay-in-api.md#payin-api)
-* [Purchases 5](../../doc/controllers/pay-in-api.md#purchases-5)
-* [Purchases 6](../../doc/controllers/pay-in-api.md#purchases-6)
-* [Get Status 5](../../doc/controllers/pay-in-api.md#get-status-5)
-* [Purchases 7](../../doc/controllers/pay-in-api.md#purchases-7)
-* [Purchases 9](../../doc/controllers/pay-in-api.md#purchases-9)
-* [Purchases 8](../../doc/controllers/pay-in-api.md#purchases-8)
-* [Create Purchase 1](../../doc/controllers/pay-in-api.md#create-purchase-1)
-* [Get Status 6](../../doc/controllers/pay-in-api.md#get-status-6)
+* [Purchases](../../doc/controllers/payin-ap-is.md#purchases)
+* [Get Status](../../doc/controllers/payin-ap-is.md#get-status)
+* [Create Purchase](../../doc/controllers/payin-ap-is.md#create-purchase)
+* [Get Status 1](../../doc/controllers/payin-ap-is.md#get-status-1)
+* [Purchases 1](../../doc/controllers/payin-ap-is.md#purchases-1)
+* [Purchases 2](../../doc/controllers/payin-ap-is.md#purchases-2)
+* [Get Status 2](../../doc/controllers/payin-ap-is.md#get-status-2)
+* [Purchases 3](../../doc/controllers/payin-ap-is.md#purchases-3)
+* [Get Status 3](../../doc/controllers/payin-ap-is.md#get-status-3)
+* [Purchases 4](../../doc/controllers/payin-ap-is.md#purchases-4)
+* [Get Status 4](../../doc/controllers/payin-ap-is.md#get-status-4)
+* [Payin AP Is](../../doc/controllers/payin-ap-is.md#payin-ap-is)
+* [Purchases 5](../../doc/controllers/payin-ap-is.md#purchases-5)
+* [Purchases 6](../../doc/controllers/payin-ap-is.md#purchases-6)
+* [Get Status 5](../../doc/controllers/payin-ap-is.md#get-status-5)
+* [Purchases 7](../../doc/controllers/payin-ap-is.md#purchases-7)
+* [Purchases 9](../../doc/controllers/payin-ap-is.md#purchases-9)
+* [Purchases 8](../../doc/controllers/payin-ap-is.md#purchases-8)
+* [Create Purchase 1](../../doc/controllers/payin-ap-is.md#create-purchase-1)
+* [Get Status 6](../../doc/controllers/payin-ap-is.md#get-status-6)
 
 
 # Purchases
@@ -168,7 +168,7 @@ body = PurchasesRequest.new(
   failure_callback: 'https://your.success.failure.url'
 )
 
-result = pay_in_api.purchases(body)
+result = payin_ap_is_api.purchases(body)
 
 if result.success?
   puts result.data
@@ -404,7 +404,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 purchase_id = 'purchaseId2'
 
-result = pay_in_api.get_status(purchase_id)
+result = payin_ap_is_api.get_status(purchase_id)
 
 if result.success?
   puts result.data
@@ -708,7 +708,7 @@ body = CreatePurchaseRequest.new(
   failure_callback: 'https://your.success.failure.url'
 )
 
-result = pay_in_api.create_purchase(body)
+result = payin_ap_is_api.create_purchase(body)
 
 if result.success?
   puts result.data
@@ -928,7 +928,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 purchase_id = 'purchaseId2'
 
-result = pay_in_api.get_status1(purchase_id)
+result = payin_ap_is_api.get_status1(purchase_id)
 
 if result.success?
   puts result.data
@@ -1220,7 +1220,7 @@ body = PurchasesRequest.new(
   failure_callback: 'https://your.success.failure.url'
 )
 
-result = pay_in_api.purchases1(body)
+result = payin_ap_is_api.purchases1(body)
 
 if result.success?
   puts result.data
@@ -1504,7 +1504,7 @@ body = PurchasesRequest2.new(
   failure_callback: 'https://test2.com'
 )
 
-result = pay_in_api.purchases2(body)
+result = payin_ap_is_api.purchases2(body)
 
 if result.success?
   puts result.data
@@ -1676,7 +1676,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 purchase_id = 'purchaseId2'
 
-result = pay_in_api.get_status2(purchase_id)
+result = payin_ap_is_api.get_status2(purchase_id)
 
 if result.success?
   puts result.data
@@ -1890,7 +1890,7 @@ body = PurchasesRequest3.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_in_api.purchases3(body)
+result = payin_ap_is_api.purchases3(body)
 
 if result.success?
   puts result.data
@@ -2113,7 +2113,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 purchase_id = 'purchaseId2'
 
-result = pay_in_api.get_status3(purchase_id)
+result = payin_ap_is_api.get_status3(purchase_id)
 
 if result.success?
   puts result.data
@@ -2404,7 +2404,7 @@ body = PurchasesRequest4.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_in_api.purchases4(body)
+result = payin_ap_is_api.purchases4(body)
 
 if result.success?
   puts result.data
@@ -2488,7 +2488,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 purchase_id = 'purchaseId2'
 
-result = pay_in_api.get_status4(purchase_id)
+result = payin_ap_is_api.get_status4(purchase_id)
 
 if result.success?
   puts result.data
@@ -2641,7 +2641,7 @@ end
 ```
 
 
-# Payin API
+# Payin AP Is
 
 ### 1\. Request Payload Structure
 
@@ -2704,14 +2704,14 @@ Once you parse `payInDetails` from the response:
 :information_source: **Note** This endpoint does not require authentication.
 
 ```ruby
-def payin_api(body)
+def payin_ap_is(body)
 ```
 
 ## Parameters
 
 | Parameter | Type | Tags | Description |
 |  --- | --- | --- | --- |
-| `body` | [`PayinApiRequest`](../../doc/models/payin-api-request.md) | Body, Required | - |
+| `body` | [`PayinApIsRequest`](../../doc/models/payin-ap-is-request.md) | Body, Required | - |
 
 ## Server
 
@@ -2726,7 +2726,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ## Example Usage
 
 ```ruby
-body = PayinApiRequest.new(
+body = PayinApIsRequest.new(
   client: Client8.new(
     email: 'ashishm.21190@gmail.com',
     street_address: 'test test',
@@ -2755,7 +2755,7 @@ body = PayinApiRequest.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_in_api.payin_api(body)
+result = payin_ap_is_api.payin_ap_is(body)
 
 if result.success?
   puts result.data
@@ -3049,7 +3049,7 @@ body = PurchasesRequest5.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_in_api.purchases5(body)
+result = payin_ap_is_api.purchases5(body)
 
 if result.success?
   puts result.data
@@ -3312,7 +3312,7 @@ body = PurchasesRequest8.new(
   failure_callback: 'https://your.success.failure.url'
 )
 
-result = pay_in_api.purchases6(body)
+result = payin_ap_is_api.purchases6(body)
 
 if result.success?
   puts result.data
@@ -3548,7 +3548,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 purchase_id = 'purchaseId2'
 
-result = pay_in_api.get_status5(purchase_id)
+result = payin_ap_is_api.get_status5(purchase_id)
 
 if result.success?
   puts result.data
@@ -3721,7 +3721,7 @@ end
 
 The API endpoint [/v1/purchases](https://api.paysecure.net/api/v1/purchases) is a POST request used to create a new purchase. The request body should contain the client information including email, address, and phone, the purchase details such as currency and products, the payment method, and various callback and redirect URLs.
 
-**Final Steps for Payin API Integration**
+**Final Steps for Payin APIs Integration**
 
 1. **Set Up Authentication & Headers**
    
@@ -3769,7 +3769,7 @@ The API endpoint [/v1/purchases](https://api.paysecure.net/api/v1/purchases) is 
        
        - failure_redirect (HTTPS URL after failure)
 
-3. **Invoke the Payin API**
+3. **Invoke the Payin APIs**
    
    - Send the JSON payload to [https://api.paysecure.net/v1/purchases](https://api.paysecure.net/v1/purchases)
    
@@ -3878,7 +3878,7 @@ body = PurchasesRequest9.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_in_api.purchases7(body)
+result = payin_ap_is_api.purchases7(body)
 
 if result.success?
   puts result.data
@@ -4110,7 +4110,7 @@ body = PurchasesRequest3.new(
   failure_callback: '<https://your>..failure.callback.url'
 )
 
-result = pay_in_api.purchases9(body)
+result = payin_ap_is_api.purchases9(body)
 
 if result.success?
   puts result.data
@@ -4318,7 +4318,7 @@ body = PurchasesRequest11.new(
   )
 )
 
-result = pay_in_api.purchases8(body)
+result = payin_ap_is_api.purchases8(body)
 
 if result.success?
   puts result.data
@@ -4642,7 +4642,7 @@ body = CreatePurchaseRequest2.new(
   failure_callback: 'https://your.failure.callback.com'
 )
 
-result = pay_in_api.create_purchase1(body)
+result = payin_ap_is_api.create_purchase1(body)
 
 if result.success?
   puts result.data
@@ -4726,7 +4726,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ```ruby
 purchase_id = 'purchaseId2'
 
-result = pay_in_api.get_status6(purchase_id)
+result = payin_ap_is_api.get_status6(purchase_id)
 
 if result.success?
   puts result.data

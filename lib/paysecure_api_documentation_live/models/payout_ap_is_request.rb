@@ -4,13 +4,13 @@
 # by APIMATIC v3.0 ( https://www.apimatic.io ).
 
 module PaysecureApiDocumentationLive
-  # PayoutApiRequest1 Model.
-  class PayoutApiRequest1 < BaseModel
+  # PayoutApIsRequest Model.
+  class PayoutApIsRequest < BaseModel
     SKIP = Object.new
     private_constant :SKIP
 
     # TODO: Write general description for this method
-    # @return [Client67]
+    # @return [Client45]
     attr_accessor :client
 
     # TODO: Write general description for this method
@@ -26,8 +26,24 @@ module PaysecureApiDocumentationLive
     attr_accessor :payout_method
 
     # TODO: Write general description for this method
+    # @return [String]
+    attr_accessor :brand_id
+
+    # TODO: Write general description for this method
     # @return [Integer]
     attr_accessor :amount
+
+    # TODO: Write general description for this method
+    # @return [String]
+    attr_accessor :success_redirect
+
+    # TODO: Write general description for this method
+    # @return [String]
+    attr_accessor :pending_redirect
+
+    # TODO: Write general description for this method
+    # @return [String]
+    attr_accessor :failure_redirect
 
     # TODO: Write general description for this method
     # @return [String]
@@ -44,7 +60,11 @@ module PaysecureApiDocumentationLive
       @_hash['purpose'] = 'purpose'
       @_hash['currency'] = 'currency'
       @_hash['payout_method'] = 'payoutMethod'
+      @_hash['brand_id'] = 'brand_id'
       @_hash['amount'] = 'amount'
+      @_hash['success_redirect'] = 'success_redirect'
+      @_hash['pending_redirect'] = 'pending_redirect'
+      @_hash['failure_redirect'] = 'failure_redirect'
       @_hash['success_callback'] = 'success_callback'
       @_hash['failure_callback'] = 'failure_callback'
       @_hash
@@ -60,8 +80,9 @@ module PaysecureApiDocumentationLive
       []
     end
 
-    def initialize(client:, purpose:, currency:, payout_method:, amount:,
-                   success_callback:, failure_callback:,
+    def initialize(client:, purpose:, currency:, payout_method:, brand_id:,
+                   amount:, success_redirect:, pending_redirect:,
+                   failure_redirect:, success_callback:, failure_callback:,
                    additional_properties: nil)
       # Add additional model properties to the instance
       additional_properties = {} if additional_properties.nil?
@@ -70,7 +91,11 @@ module PaysecureApiDocumentationLive
       @purpose = purpose
       @currency = currency
       @payout_method = payout_method
+      @brand_id = brand_id
       @amount = amount
+      @success_redirect = success_redirect
+      @pending_redirect = pending_redirect
+      @failure_redirect = failure_redirect
       @success_callback = success_callback
       @failure_callback = failure_callback
       @additional_properties = additional_properties
@@ -81,11 +106,18 @@ module PaysecureApiDocumentationLive
       return nil unless hash
 
       # Extract variables from the hash.
-      client = Client67.from_hash(hash['client']) if hash['client']
+      client = Client45.from_hash(hash['client']) if hash['client']
       purpose = hash.key?('purpose') ? hash['purpose'] : nil
       currency = hash.key?('currency') ? hash['currency'] : nil
       payout_method = hash.key?('payoutMethod') ? hash['payoutMethod'] : nil
+      brand_id = hash.key?('brand_id') ? hash['brand_id'] : nil
       amount = hash.key?('amount') ? hash['amount'] : nil
+      success_redirect =
+        hash.key?('success_redirect') ? hash['success_redirect'] : nil
+      pending_redirect =
+        hash.key?('pending_redirect') ? hash['pending_redirect'] : nil
+      failure_redirect =
+        hash.key?('failure_redirect') ? hash['failure_redirect'] : nil
       success_callback =
         hash.key?('success_callback') ? hash['success_callback'] : nil
       failure_callback =
@@ -99,11 +131,15 @@ module PaysecureApiDocumentationLive
       )
 
       # Create object from extracted values.
-      PayoutApiRequest1.new(client: client,
+      PayoutApIsRequest.new(client: client,
                             purpose: purpose,
                             currency: currency,
                             payout_method: payout_method,
+                            brand_id: brand_id,
                             amount: amount,
+                            success_redirect: success_redirect,
+                            pending_redirect: pending_redirect,
+                            failure_redirect: failure_redirect,
                             success_callback: success_callback,
                             failure_callback: failure_callback,
                             additional_properties: additional_properties)
@@ -113,18 +149,22 @@ module PaysecureApiDocumentationLive
     def to_s
       class_name = self.class.name.split('::').last
       "<#{class_name} client: #{@client}, purpose: #{@purpose}, currency: #{@currency},"\
-      " payout_method: #{@payout_method}, amount: #{@amount}, success_callback:"\
-      " #{@success_callback}, failure_callback: #{@failure_callback}, additional_properties:"\
-      " #{@additional_properties}>"
+      " payout_method: #{@payout_method}, brand_id: #{@brand_id}, amount: #{@amount},"\
+      " success_redirect: #{@success_redirect}, pending_redirect: #{@pending_redirect},"\
+      " failure_redirect: #{@failure_redirect}, success_callback: #{@success_callback},"\
+      " failure_callback: #{@failure_callback}, additional_properties: #{@additional_properties}>"
     end
 
     # Provides a debugging-friendly string with detailed object information.
     def inspect
       class_name = self.class.name.split('::').last
       "<#{class_name} client: #{@client.inspect}, purpose: #{@purpose.inspect}, currency:"\
-      " #{@currency.inspect}, payout_method: #{@payout_method.inspect}, amount:"\
-      " #{@amount.inspect}, success_callback: #{@success_callback.inspect}, failure_callback:"\
-      " #{@failure_callback.inspect}, additional_properties: #{@additional_properties}>"
+      " #{@currency.inspect}, payout_method: #{@payout_method.inspect}, brand_id:"\
+      " #{@brand_id.inspect}, amount: #{@amount.inspect}, success_redirect:"\
+      " #{@success_redirect.inspect}, pending_redirect: #{@pending_redirect.inspect},"\
+      " failure_redirect: #{@failure_redirect.inspect}, success_callback:"\
+      " #{@success_callback.inspect}, failure_callback: #{@failure_callback.inspect},"\
+      " additional_properties: #{@additional_properties}>"
     end
   end
 end

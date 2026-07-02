@@ -1,11 +1,11 @@
 
-# Payout Api Request
+# Payout Ap Is Request
 
 *This model accepts additional fields of type Object.*
 
 ## Structure
 
-`PayoutApiRequest`
+`PayoutApIsRequest`
 
 ## Fields
 
@@ -27,7 +27,7 @@
 ## Example
 
 ```ruby
-payout_api_request = PayoutApiRequest.new(
+payout_ap_is_request = PayoutApIsRequest.new(
   client: Client45.new(
     email: 'ashishm.21190@gmail.com',
     country: 'MX',
